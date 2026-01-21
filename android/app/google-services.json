@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "506946237398",
+    "project_id": "smartreg-nubtk",
+    "storage_bucket": "smartreg-nubtk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506946237398:android:d02ac4ba22d26b2651ea77",
+        "android_client_info": {
+          "package_name": "com.example.smartreg_nubtk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUfQDXdqfnXk6MniHjKZOz1oYE5Fxxnro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506946237398:android:59b46a1aeb0d878d51ea77",
+        "android_client_info": {
+          "package_name": "com.example.smartreg_nubtkk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUfQDXdqfnXk6MniHjKZOz1oYE5Fxxnro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

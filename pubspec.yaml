@@ -1,0 +1,40 @@
+name: smartreg_nubtkk
+description: Smart Registration App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core
+  firebase_core: ^4.3.0
+
+  # Firestore Database
+  cloud_firestore: ^6.1.1
+
+  # Firebase Authentication
+  firebase_auth: ^6.0.1
+
+  # Firebase Storage
+  firebase_storage: ^13.0.1
+
+  # Firebase Cloud Messaging
+  firebase_messaging: ^16.0.1
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/nubtk_logo.jpg
